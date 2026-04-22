@@ -1,4 +1,8 @@
 ```
+cargo add rhai
+```
+
+```
 cargo run src/rule1.rhai
 ```
 
